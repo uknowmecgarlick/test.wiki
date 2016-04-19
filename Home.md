@@ -2,7 +2,8 @@
 
 ## This is the second header
 
-I am thinking that walking the user through all the various options on this wiki might be very helpful in teaching them how to be able to create and edit wiki documents.
+I am thinking that walking the user through all the various options on this wiki might be very helpful in teaching them how to be able to create and edit wiki documents.   
+
 
 ```
 This is code that can be used.
